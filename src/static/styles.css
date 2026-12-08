@@ -58,20 +58,92 @@ section h3 {
 }
 
 .activity-card {
-  margin-bottom: 15px;
-  padding: 15px;
-  border: 1px solid #ddd;
-  border-radius: 5px;
-  background-color: #f9f9f9;
+  margin-bottom: 18px;
+  padding: 18px;
+  border: 1px solid #e3e8f0;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #fff, #f8faff);
+  box-shadow: 0 4px 12px rgba(26, 35, 126, 0.06);
 }
 
 .activity-card h4 {
   margin-bottom: 10px;
-  color: #0066cc;
+  color: #1a237e;
+  font-size: 1.1rem;
 }
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.participants-section {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #e3e8f0;
+}
+
+.participants-section h5 {
+  margin-bottom: 8px;
+  color: #46516b;
+  font-size: 0.9rem;
+}
+
+.participants-list {
+  display: grid;
+  gap: 6px;
+  list-style: none;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 9px;
+  border-radius: 7px;
+  background-color: #f0f3fa;
+  color: #384258;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.participants-empty {
+  color: #778096;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.participant-remove {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  border: 1px solid #f1c8cc;
+  border-radius: 7px;
+  background-color: #fff5f5;
+  color: #b42332;
+}
+
+.participant-remove:hover {
+  background-color: #ffe4e6;
+}
+
+.participant-remove:focus-visible {
+  outline: 3px solid rgba(180, 35, 50, 0.25);
+  outline-offset: 2px;
+}
+
+.participant-remove svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
 }
 
 .form-group {
